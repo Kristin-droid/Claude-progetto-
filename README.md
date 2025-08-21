@@ -1,2 +1,2 @@
 # Claude-progetto-
-Modicha il nome del progetto  - addestramento 
+Modifica il nome del progetto  - adestramento 
